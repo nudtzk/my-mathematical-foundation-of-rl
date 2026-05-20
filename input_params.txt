@@ -1,0 +1,9 @@
+row = 5
+col = 5
+b_r = -1
+f_r = -10
+t_r = 1
+n_r = -0.001
+gamma = 0.9
+fixed_lr = 0.1
+epsilon = 0.1
